@@ -7,7 +7,14 @@
 
 ## Virtual Judges
 
+* [CodeForces](https://github.com/ZsgsDesign/NOJ/wiki/CodeForces)
+* [ContestHunter](https://github.com/ZsgsDesign/NOJ/wiki/ContestHunter)
+* [POJ](https://github.com/ZsgsDesign/NOJ/wiki/POJ)
+* [Vijos](https://github.com/ZsgsDesign/NOJ/wiki/Vijos)
+* [PTA](https://github.com/ZsgsDesign/NOJ/wiki/PTA)
+* [UVa](https://github.com/ZsgsDesign/NOJ/wiki/UVa)
 * [HDU](https://github.com/ZsgsDesign/NOJ/wiki/HDU)
+* [UVaLive](https://github.com/ZsgsDesign/NOJ/wiki/UVaLive)
 
 ## Information
 

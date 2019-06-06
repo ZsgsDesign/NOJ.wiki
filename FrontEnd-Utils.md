@@ -51,7 +51,7 @@ confirm(content , title , cbObj , icon, backdrop)
    * type: object
    * default: {done:function(){},deny:function(){},cancel:function(){}}
    * description: function `done`,`deny`,`cancel` will be evoked in specific occasion 
-   * remark: function `calcel` has not been used
+   * remark: function `cancel` has not been used
 4. icon:
    * type: string
    * default: "information-outline"
@@ -83,7 +83,7 @@ Accessible since 0.2.3
 # prompt
 Pop up a prompt box with done&deny button
 ```javascript
-confirm(content , title , cbObj , icon, backdrop)
+prompt(content , title , cbObj , icon, backdrop)
 ```
 1. content:
    * type: string
@@ -97,7 +97,7 @@ confirm(content , title , cbObj , icon, backdrop)
    * type: object
    * default: {done:function(text){},deny:function(text){},cancel:function(text){}}
    * description: function `done`,`deny`,`cancel` will be evoked in specific occasion , param text is the value of the input component
-   * remark: function `calcel` has not been used
+   * remark: function `cancel` has not been used
 4. icon:
    * type: string
    * default: "information-outline"

@@ -4,6 +4,7 @@
     * [Install NOJ](https://github.com/ZsgsDesign/NOJ/wiki/Installation-Guide)
     * [Install JudgeServer](https://github.com/ZsgsDesign/NOJ/wiki/JudgeServer-Guide)
 * [API Reference](https://github.com/ZsgsDesign/NOJ/)
+* [FrontEnd Utils](https://github.com/ZsgsDesign/NOJ/wiki/FrontEnd-Utils)
 
 ## Virtual Judges
 

@@ -30,6 +30,10 @@ alert('content','title','information-outline',true)
 
 None
 
+## Availability
+
+accessible above version 0.2.2
+
 # confirm
 Pop up a confirm box with done&deny button
 ```javascript
@@ -72,6 +76,9 @@ confirm('content','title',{
 
 function `calcel` has not been used
 
+## Availability
+
+accessible above version 0.2.2
 
 # prompt
 Pop up a prompt box with done&deny button
@@ -115,3 +122,7 @@ prompt('write down you name','name',{
 
 function `calcel` has not been used
 param text is the value of the input component
+
+## Availability
+
+accessible above version 0.2.2

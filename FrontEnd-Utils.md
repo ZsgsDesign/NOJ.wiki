@@ -32,7 +32,7 @@ None
 
 ## Availability
 
-accessible above version 0.2.2
+Accessible since 0.2.3
 
 # confirm
 Pop up a confirm box with done&deny button
@@ -78,7 +78,7 @@ function `calcel` has not been used
 
 ## Availability
 
-accessible above version 0.2.2
+Accessible since 0.2.3
 
 # prompt
 Pop up a prompt box with done&deny button
@@ -125,4 +125,4 @@ param text is the value of the input component
 
 ## Availability
 
-accessible above version 0.2.2
+Accessible since 0.2.3

@@ -74,7 +74,7 @@ confirm('content','title',{
 ```
 ## explanation
 
-function `calcel` has not been used
+function `cancel` has not been used
 
 ## Availability
 
@@ -120,7 +120,7 @@ prompt('write down you name','name',{
 ```
 ## explanation
 
-function `calcel` has not been used
+function `cancel` has not been used
 param text is the value of the input component
 
 ## Availability

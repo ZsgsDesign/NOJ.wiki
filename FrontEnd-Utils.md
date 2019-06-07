@@ -144,9 +144,9 @@ text:
 
 ```javascript
 prompt({
-    content:'write down you name',
-    title:'name',
-    placeholder:"input you name",
+    content:'Please tell us your name.',
+    title:'Your Name',
+    placeholder:"write down your name",
     icon:'information-outline',
     backdrop:true
 },function(deny,text){

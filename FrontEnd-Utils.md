@@ -1,5 +1,5 @@
 # alert
-Pop up a alert box with a confirmation button
+Pop up an alert box with a confirmation button
 ```javascript
 alert(content, title, icon, backdrop)
 ```

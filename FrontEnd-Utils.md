@@ -33,7 +33,7 @@ alert('content','title','information-outline',true)
 
 None
 
-## Availability
+## availability
 
 Accessible since 0.2.3
 
@@ -91,7 +91,7 @@ confirm({
 
 None
 
-## Availability
+## availability
 
 Accessible since 0.2.3
 
@@ -163,6 +163,6 @@ prompt({
 
 param text is the value of the input component
 
-## Availability
+## availability
 
 Accessible since 0.2.3

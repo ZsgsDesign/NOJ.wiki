@@ -107,27 +107,27 @@ content:
    * **type:** string
    * **default:** undefined
    * **description:** title of alert box
-   
+
 title:
    * **type:** string
    * **default:** "Notice"
    * **description:** content of alert box
-   
+
 placeholder:
    * **type:** string
    * **default:** "Input Field"
    * **description:** the placeholder of input
-   
+
 value:
    * **type:** string
    * **default:** undefined
    * **description:** the value of input
-   
+
 icon:
    * **type:** string
    * **default:** "information-outline"
    * **description:** the class name of the alert box's icon
-   
+
 backdrop:
    * **type:** string | boolean
    * **default:** "static"
@@ -164,5 +164,41 @@ prompt({
 param text is the value of the input component
 
 ## availability
+
+Accessible since 0.2.3
+
+
+# notify
+pop up global notification
+```javascript
+notify(title,body,icon,tag){
+```
+1. title:
+   * type: string
+   * default: undefined
+   * description: the title of notification
+2. body:
+   * type: string
+   * default: undefined
+   * description: the body of the notification
+4. icon:
+   * type: string
+   * default: "/static/img/njupt.png"
+   * description: the path of icon
+5. tag:
+   * type: string
+   * default: "default"
+   * description: the tag of notification
+## example
+
+```javascript
+notify("Welcome",'Hi, welcome back to the Fully new NOJ',"/static/img/notify/njupt.png",'welcome');
+
+```
+## explanation
+
+None
+
+## Availability
 
 Accessible since 0.2.3

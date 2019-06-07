@@ -115,7 +115,7 @@ title:
    
 placeholder:
    * **type:** string
-   * **default:** undefined
+   * **default:** "Input Field"
    * **description:** the placeholder of input
    
 value:

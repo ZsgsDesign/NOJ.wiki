@@ -5,9 +5,9 @@ alert(content, title, icon, backdrop)
 ```
 ## params
 1. content:
-   * type: string
-   * default: undefined
-   * description: title of alert box
+   * **type:** string
+   * **default:** undefined
+   * **description:** title of alert box
 2. title:
    * type: string
    * default: "Notice"
@@ -33,6 +33,8 @@ None
 ## Availability
 
 Accessible since 0.2.3
+
+***
 
 # confirm
 Pop up a confirm box with done&deny button
@@ -63,7 +65,12 @@ confirm({content , title , icon, backdrop},callback)
 ## example
 
 ```javascript
-confirm({content:'content',title:'title',icon:'information-outline',backdrop:true},function(deny){
+confirm({
+	content:'content',
+	title:'title',
+	icon:'information-outline',
+	backdrop:true
+},function(deny){
 	if(deny){
 		console.log('deny');
 	}
@@ -79,6 +86,8 @@ None
 ## Availability
 
 Accessible since 0.2.3
+
+***
 
 # prompt
 Pop up a prompt box with done&deny button
@@ -116,8 +125,13 @@ prompt({content , title ,placeholder, value , icon, backdrop},callback)
 ## example
 
 ```javascript
-prompt({content:'write down you name',title:'name',
-placeholder:"input you name",icon:'information-outline',backdrop:true},function(deny,text){
+prompt({
+	content:'write down you name',
+	title:'name',
+	placeholder:"input you name",
+	icon:'information-outline',
+	backdrop:true
+},function(deny,text){
 	if(!deny){
 		console.log(`you are ${text},done`)
 	}

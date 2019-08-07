@@ -11,7 +11,7 @@ Here is detailed step about deploying NOJ:
 1. You need to have a server and installed the following:
     - [PHP ^7.1.3(recommend 7.3.4)](http://php.net/downloads.php)
     - [Composer ^1.8.5(recommend 1.8.5)](https://getcomposer.org)
-    - [MySQL ^5.5.3(recommend 8.0)](https://www.mysql.com/)
+    - [MySQL ^5.7(recommend 8.0)](https://www.mysql.com/)
     - [Redis ^3.2.1(recommend 5.0)](https://redis.io)
 
 2. Clone NOJ to your website folder;

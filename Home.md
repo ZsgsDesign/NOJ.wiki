@@ -14,4 +14,4 @@ NOJ's another online judge platform, stands for NJUPT Online Judge. It's written
 
 ## NOJ Documentation
 
-For installation options and troubleshooting tips, see [NOJ Documentation](https://njuptaaa.github.io/docs/).
+**For installation options and troubleshooting tips, see [NOJ Documentation](https://njuptaaa.github.io/docs/).**

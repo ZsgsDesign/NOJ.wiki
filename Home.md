@@ -11,3 +11,7 @@ NOJ's another online judge platform, stands for NJUPT Online Judge. It's written
 ![GitHub repo size](https://img.shields.io/github/repo-size/ZsgsDesign/NOJ.svg?style=flat-square)
 ![Stars](https://img.shields.io/github/stars/zsgsdesign/noj.svg?style=flat-square)
 ![Forks](https://img.shields.io/github/forks/zsgsdesign/noj.svg?style=flat-square)
+
+## Installation
+
+For installation options and troubleshooting tips, see [installation](https://njuptaaa.github.io/docs/).
